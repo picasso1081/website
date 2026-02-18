@@ -15,14 +15,15 @@
   left: 0;
   width: 100%;
   height: 100%;
-  /* Prevent image selection and dragging which interferes with the slider */
   user-select: none;
   -webkit-user-select: none;
   -ms-user-select: none;
 }
 
-.afterImage > :global(img),
-.beforeImageWrapper > :global(img) {
+.afterImage :global(img),
+.beforeImageWrapper :global(img) {
+  /* Ensure the image covers the container without distortion */
+  object-fit: cover;
   pointer-events: none;
 }
 
@@ -32,20 +33,18 @@
   clip-path: inset(0 calc(100% - var(--position)) 0 0);
 }
 
-/* The .slider div is now the line itself */
 .slider {
   position: absolute;
   top: 0;
   left: var(--position);
   transform: translateX(-50%);
-  width: 3px; /* The line has width */
+  width: 3px;
   height: 100%;
   background-color: white;
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
   z-index: 3;
 }
 
-/* The icon is a child of the slider, positioned in its center */
 .sliderIcon {
   position: absolute;
   top: 50%;
@@ -60,6 +59,6 @@
   justify-content: center;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
   color: #333;
-  pointer-events: all; /* Make sure we can interact with the icon */
+  pointer-events: all;
   cursor: col-resize;
 }

@@ -1,5 +1,6 @@
+
 import React from 'react';
-import FillImage from '@/app/components/FillImage';
+import Image from 'next/image';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -10,20 +11,23 @@ export const metadata: Metadata = {
 
 const SunroomsAdditionsPage = () => {
   return (
-    <div className="container-fluid" style={{ backgroundColor: '#f8f9fa' }}>
-      <header className="text-center py-5">
+    <div className="container py-5">
+      <header className="text-center mb-5">
         <h1 className="display-4">Sunrooms & Home Additions</h1>
         <p className="lead">Expand your living space and add value to your home.</p>
       </header>
 
-      <main className="container">
+      <main>
         <section className="py-5">
           <div className="row">
             <div className="col-md-6 mb-4">
-              <FillImage
+              <Image
                 src="/sun-room-entry-general-contractor-boston.jpeg"
                 alt="Entrance to a newly built sunroom addition in a Boston home"
-                className="rounded shadow"
+                width={800}
+                height={600}
+                className="rounded shadow img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
             <div className="col-md-6 d-flex flex-column justify-content-center">
@@ -50,10 +54,13 @@ const SunroomsAdditionsPage = () => {
               </p>
             </div>
             <div className="col-md-6 mb-4 order-md-1">
-              <FillImage
+              <Image
                 src="/sun-room-walls-general-contractor-boston.jpeg"
                 alt="Interior of a sunroom under construction, showing walls and windows"
-                className="rounded shadow"
+                width={800}
+                height={600}
+                className="rounded shadow img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
           </div>

@@ -26,7 +26,7 @@ export default function HomePage() {
     {
       type: 'comparison' as const,
       before: '/basement_stairs-general-contracting-boston.png',
-      after: '/basement-stairs-reno-boston-general-contracting.webp',
+      after: '/basement-stairs-reno-boston-general-contracting.jpeg',
       alt: 'Staircase remodel before and after'
     },
     {

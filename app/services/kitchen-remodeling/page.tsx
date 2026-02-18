@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const KitchenRemodelingPage = () => {
     return (
-        <div className="container px-4 py-5">
+        <div className="container py-5">
             <h1 className="display-5 fw-bold mb-4 text-center">Transform Your Kitchen with Our Remodeling Services</h1>
             <p className="fs-5 text-secondary mb-5 text-center">
                 The kitchen is the heart of the home, and we specialize in creating beautiful, functional kitchens that fit your lifestyle and budget. Whether you&apos;re looking for a complete overhaul or a few simple updates, our team can bring your vision to life.
@@ -16,6 +16,7 @@ const KitchenRemodelingPage = () => {
                     width={800}
                     height={600}
                     className="img-fluid rounded shadow"
+                    style={{ width: '100%', height: 'auto' }}
                 />
             </div>
             <div className="row justify-content-center">
@@ -26,19 +27,19 @@ const KitchenRemodelingPage = () => {
                     </p>
                     <ul className="list-group list-group-flush mb-4">
                         <li className="list-group-item bg-transparent border-secondary">
-                            <h3 className="fs-4 fw-bold">Custom Cabinet Installation & Refacing</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Custom Cabinet Installation & Refacing</h3>
                             <p className="text-secondary">We offer a wide range of cabinet styles and finishes to create the perfect look for your kitchen.</p>
                         </li>
                         <li className="list-group-item bg-transparent border-secondary">
-                            <h3 className="fs-4 fw-bold">Countertop Installation</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Countertop Installation</h3>
                             <p className="text-secondary">Choose from a variety of materials, including granite, quartz, and marble, to create a durable and beautiful workspace.</p>
                         </li>
                         <li className="list-group-item bg-transparent border-secondary">
-                            <h3 className="fs-4 fw-bold">Backsplash & Appliance Installation</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Backsplash & Appliance Installation</h3>
                             <p className="text-secondary">We can help you select and install the perfect backsplash and appliances to complete your kitchen&apos;s new look.</p>
                         </li>
                         <li className="list-group-item bg-transparent border-secondary">
-                            <h3 className="fs-4 fw-bold">Lighting & Flooring</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Lighting & Flooring</h3>
                             <p className="text-secondary">The right lighting and flooring can make all the difference. We&apos;ll help you choose the best options for your space.</p>
                         </li>
                     </ul>

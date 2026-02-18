@@ -9,8 +9,8 @@ import Footer from "./components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "G General Construction",
-  description: "Boston's most trusted general contractor for home renovations, kitchen and bathroom remodeling, and more.",
+  title: "Boston's G.C.",
+  description: "Boston's general contractor for home renovations, kitchen and bathroom remodeling, and more.",
 };
 
 export default function RootLayout({
@@ -22,7 +22,7 @@ export default function RootLayout({
     <html lang="en" data-scroll-behavior="smooth">
       <body className={inter.className}>
         <Header />
-        {children}
+        <main className="wrapper">{children}</main>
         <Footer />
       </body>
     </html>

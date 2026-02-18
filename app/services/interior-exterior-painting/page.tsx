@@ -1,5 +1,6 @@
+
 import React from 'react';
-import FillImage from '@/app/components/FillImage';
+import Image from 'next/image';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -10,20 +11,23 @@ export const metadata: Metadata = {
 
 const PaintingPage = () => {
   return (
-    <div className="container-fluid" style={{ backgroundColor: '#f8f9fa' }}>
-      <header className="text-center py-5">
+    <div className="container py-5">
+      <header className="text-center mb-5">
         <h1 className="display-4">Interior & Exterior Painting</h1>
         <p className="lead">A fresh coat of paint can redefine your space. Let our experts handle it.</p>
       </header>
 
-      <main className="container">
+      <main>
         <section className="py-5">
           <div className="row">
             <div className="col-md-6 mb-4">
-              <FillImage
+              <Image
                 src="/exterior_painting_boston_massachusetts.png"
                 alt="Exterior of a house being professionally painted in Boston"
-                className="rounded shadow"
+                width={800}
+                height={600}
+                className="rounded shadow img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
             <div className="col-md-6 d-flex flex-column justify-content-center">
@@ -47,10 +51,13 @@ const PaintingPage = () => {
               </p>
             </div>
             <div className="col-md-6 mb-4 order-md-1">
-              <FillImage
+              <Image
                 src="/work-truck-painting-boston_general_contracting.png"
                 alt="D&D General Contracting work truck with painting equipment"
-                className="rounded shadow"
+                width={800}
+                height={600}
+                className="rounded shadow img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
           </div>
@@ -61,28 +68,24 @@ const PaintingPage = () => {
           <div className="row text-center">
             <div className="col-md-3">
               <div className="p-3">
-                <i className="fas fa-search fa-3x text-primary mb-3"></i>
                 <h5>1. Consultation</h5>
                 <p>We discuss your needs, assess the space, and provide a detailed estimate.</p>
               </div>
             </div>
             <div className="col-md-3">
               <div className="p-3">
-                <i className="fas fa-paint-roller fa-3x text-primary mb-3"></i>
                 <h5>2. Preparation</h5>
                 <p>We protect your furniture, fix imperfections, and prepare surfaces for painting.</p>
               </div>
             </div>
             <div className="col-md-3">
-              <div className="p-3">
-                <i className="fas fa-check-circle fa-3x text-primary mb-3"></i>
+              <div class-="p-3">
                 <h5>3. Painting</h5>
                 <p>Our expert painters apply even coats for a flawless, durable finish.</p>
               </div>
             </div>
             <div className="col-md-3">
               <div className="p-3">
-                <i className="fas fa-broom fa-3x text-primary mb-3"></i>
                 <h5>4. Cleanup</h5>
                 <p>We conduct a thorough cleanup and a final walk-through to ensure your satisfaction.</p>
               </div>

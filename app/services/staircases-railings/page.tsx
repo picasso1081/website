@@ -1,6 +1,7 @@
+
 import React from 'react';
+import Image from 'next/image';
 import ImageComparison from '@/app/components/ImageComparison';
-import FillImage from '@/app/components/FillImage';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -11,13 +12,13 @@ export const metadata: Metadata = {
 
 const StaircasesRailingsPage = () => {
   return (
-    <div className="container-fluid" style={{ backgroundColor: '#f8f9fa' }}>
-      <header className="text-center py-5">
+    <div className="container py-5">
+      <header className="text-center mb-5">
         <h1 className="display-4">Staircases & Railings</h1>
         <p className="lead">Elevate your home&apos;s design with custom-built staircases and railings.</p>
       </header>
 
-      <main className="container">
+      <main>
         <section className="py-5">
           <h2 className="text-center mb-4">From Functional to Feature</h2>
           <p className="text-center mx-auto" style={{ maxWidth: '800px' }}>
@@ -37,10 +38,13 @@ const StaircasesRailingsPage = () => {
         <section className="py-5">
           <div className="row align-items-center">
             <div className="col-md-6 mb-4">
-              <FillImage
+              <Image
                 src="/basement_stairs-general-contracting-boston.png"
                 alt="Newly constructed basement stairs by a general contractor in Boston"
-                className="rounded shadow"
+                width={800}
+                height={600}
+                className="rounded shadow img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
             <div className="col-md-6">
@@ -64,10 +68,13 @@ const StaircasesRailingsPage = () => {
         <section className="py-5 bg-light rounded shadow">
           <div className="row align-items-center">
             <div className="col-md-6 order-md-2">
-              <FillImage
-                src="/basement-stairs-reno-boston-general-contracting.webp"
+              <Image
+                src="/basement-stairs-reno-boston-general-contracting.jpeg"
                 alt="Renovated basement stairs with new railings in a Boston home"
-                className="rounded shadow-lg"
+                width={800}
+                height={600}
+                className="rounded shadow-lg img-fluid"
+                style={{ width: '100%', height: 'auto' }}
               />
             </div>
             <div className="col-md-6 order-md-1">

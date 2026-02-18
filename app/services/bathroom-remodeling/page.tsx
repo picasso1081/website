@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const BathroomRemodelingPage = () => {
     return (
-        <div className="container px-4 py-5">
+        <div className="container py-5">
             <h1 className="display-5 fw-bold mb-4 text-center">Expert Bathroom Remodeling in Boston</h1>
             <p className="fs-5 text-secondary mb-5 text-center">
                 Create the bathroom of your dreams with our expert remodeling services. We handle every aspect of your bathroom remodel, combining functional design with high-quality materials to create a space that is both beautiful and practical.
@@ -16,6 +16,7 @@ const BathroomRemodelingPage = () => {
                     width={800}
                     height={600}
                     className="img-fluid rounded shadow"
+                    style={{ width: '100%', height: 'auto' }}
                 />
             </div>
             <div className="row justify-content-center">

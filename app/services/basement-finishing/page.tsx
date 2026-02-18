@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const BasementFinishingPage = () => {
     return (
-        <div className="container px-4 py-5">
+        <div className="container py-5">
             <h1 className="display-5 fw-bold mb-4 text-center">Transform Your Basement with Our Finishing Services</h1>
             <p className="fs-5 text-secondary mb-5 text-center">
                 Unlock the full potential of your home by transforming your unfinished basement into a beautiful, functional, and valuable living space. At Dan&apos;s Painting and General Contracting, we specialize in high-quality basement finishing services in the Boston area, tailored to your unique needs and vision.
@@ -31,19 +31,19 @@ const BasementFinishingPage = () => {
                     </p>
                     <ul className="list-group list-group-flush mb-4">
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Design and Planning:</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Design and Planning:</h3>
                             <p className="text-secondary">Our team works closely with you to design a layout that maximizes your space and reflects your lifestyle. We consider all factors, including lighting, moisture control, and intended use, to create a plan that is both practical and inspiring.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Framing and Insulation:</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Framing and Insulation:</h3>
                             <p className="text-secondary">We construct a sturdy and durable framework for your new living area and install high-quality insulation to ensure your basement is comfortable and energy-efficient year-round.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Drywall and Flooring:</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Drywall and Flooring:</h3>
                             <p className="text-secondary">Our expert craftsmen install drywall to create smooth, paint-ready walls and ceilings. We also offer a wide range of flooring options to complete the look of your new space.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Electrical and Plumbing:</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Electrical and Plumbing:</h3>
                             <p className="text-secondary">We handle all necessary electrical and plumbing work to ensure your basement is fully equipped and up to code.</p>
                         </li>
                     </ul>

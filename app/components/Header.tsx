@@ -5,7 +5,7 @@ import Link from 'next/link';
 const Header = () => {
   return (
     <header className="navbar navbar-light bg-white fixed-top border-bottom">
-      <div className="container d-flex justify-content-between align-items-center">
+      <div className="container">
         <Link href="/" className="navbar-brand">
           Dan&apos;s Paint & GC
         </Link>

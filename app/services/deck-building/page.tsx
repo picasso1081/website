@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const DeckBuildingPage = () => {
     return (
-        <div className="container px-4 py-5">
+        <div className="container py-5">
             <h1 className="display-5 fw-bold mb-4 text-center">Custom Deck Building in Boston</h1>
             <p className="fs-5 text-secondary mb-5 text-center">
                 Enjoy the outdoors and enhance your home&apos;s living space with a beautiful, custom-built deck. We handle everything from design to construction, creating the perfect outdoor oasis for you.
@@ -16,6 +16,7 @@ const DeckBuildingPage = () => {
                     width={800}
                     height={600}
                     className="img-fluid rounded shadow"
+                    style={{ width: '100%', height: 'auto' }}
                 />
             </div>
             <div className="row justify-content-center">

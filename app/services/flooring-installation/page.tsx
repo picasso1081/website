@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const FlooringInstallationPage = () => {
     return (
-        <div className="container px-4 py-5">
+        <div className="container py-5">
             <h1 className="display-5 fw-bold mb-4 text-center">Professional Flooring Installation in Boston</h1>
             <p className="fs-5 text-secondary mb-5 text-center">
                 From hardwood to tile, we install a wide variety of flooring to enhance the beauty and value of your home. Our team will help you choose the right material and install it with precision and care.
@@ -16,7 +16,7 @@ const FlooringInstallationPage = () => {
                     width={800}
                     height={600}
                     className="img-fluid rounded shadow"
-                    style={{ height: 'auto' }}
+                    style={{ width: '100%', height: 'auto' }}
                 />
             </div>
             <div className="row justify-content-center">
@@ -27,19 +27,19 @@ const FlooringInstallationPage = () => {
                     </p>
                     <ul className="list-group list-group-flush mb-4">
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Hardwood, Laminate, Vinyl, and Tile</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Hardwood, Laminate, Vinyl, and Tile</h3>
                             <p className="text-secondary">We install a diverse selection of high-quality flooring materials to match your style and budget.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Expert Installation and Finishing</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Expert Installation and Finishing</h3>
                             <p className="text-secondary">Our experienced installers ensure every plank and tile is perfectly placed for a beautiful, long-lasting finish.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Subfloor Preparation and Repair</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Subfloor Preparation and Repair</h3>
                             <p className="text-secondary">A great floor starts with a solid foundation. We handle all necessary subfloor repairs and preparation.</p>
                         </li>
                         <li className="list-group-item bg-transparent text-light border-secondary">
-                            <h3 className="fs-4 fw-bold">Free In-Home Estimates</h3>
+                            <h3 className="fs-4 fw-bold text-dark">Free In-Home Estimates</h3>
                             <p className="text-secondary">We offer complimentary in-home consultations and estimates to help you get started on your flooring project.</p>
                         </li>
                     </ul>
