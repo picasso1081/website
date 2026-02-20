@@ -1,17 +1,24 @@
 'use client';
 
-import Link from 'next/link';
+import { Navbar, Nav, Container } from 'react-bootstrap';
+import { TelephoneFill } from 'react-bootstrap-icons';
 
 const Header = () => {
   return (
-    <header className="navbar navbar-light bg-white fixed-top border-bottom">
-      <div className="container">
-        <Link href="/" className="navbar-brand">
+    <Navbar bg="white" expand="lg" fixed="top" className="border-bottom">
+      <Container>
+        <a href="/" className="navbar-brand">
           Dan&apos;s Paint & GC
-        </Link>
-        <a href="tel:+18577629752" className="nav-link text-dark fw-bold">(857) 762-9752</a>
-      </div>
-    </header>
+        </a>
+        <Nav className="ms-auto">
+          <a href="tel:+18577629752" className="nav-link fw-bold">
+            <TelephoneFill className="me-2" />
+            <span className="visually-hidden">Call us at</span>
+            (857) 762-9752
+          </a>
+        </Nav>
+      </Container>
+    </Navbar>
   );
 };
 

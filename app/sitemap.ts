@@ -1,24 +1,22 @@
 import { MetadataRoute } from 'next'
  
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://danspaintgc.com';
+  const baseUrl = 'https://www.danspaintgc.com';
 
   const staticPages = [
     '/',
-    '/#about',
-    '/#contact',
-    '/terms',
-    '/privacy',
+    '/terms-of-service',
+    '/privacy-policy',
     '/disclaimer'
   ];
 
   const servicePages = [
-    '/services/interior-painting',
-    '/services/bathroom-remodeling',
-    '/services/kitchen-remodeling',
-    '/services/deck-building',
     '/services/basement-finishing',
+    '/services/bathroom-remodeling',
+    '/services/deck-building',
     '/services/flooring-installation',
+    '/services/interior-exterior-painting',
+    '/services/kitchen-remodeling',
     '/services/siding',
     '/services/staircases-railings',
     '/services/sunrooms-additions'

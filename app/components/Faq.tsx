@@ -1,6 +1,6 @@
-
-"use client";
+'use client';
 import { FC } from "react";
+import { Container, Row, Col, Accordion } from 'react-bootstrap';
 
 const faqData = {
   "@context": "https://schema.org",
@@ -75,43 +75,27 @@ const faqData = {
 
 const Faq: FC = () => {
   return (
-    <div className="container px-4 py-5" id="faq">
-      <div className="row">
-        <div className="col-lg-8 mx-auto">
+    <Container as="section" id="faq" className="px-4 py-5">
+      <Row className="justify-content-center">
+        <Col lg={10}>
           <h2 className="pb-2 border-bottom text-center">Frequently Asked Questions</h2>
-          <div className="accordion accordion-flush" id="faq-accordion">
-              {faqData.mainEntity.map((item, index) => (
-              <div className="accordion-item" key={index}>
-                  <h2 className="accordion-header" id={`flush-heading-${index}`}>
-                  <button
-                      className="accordion-button collapsed"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target={`#flush-collapse-${index}`}
-                      aria-expanded="false"
-                      aria-controls={`flush-collapse-${index}`}
-                  >
-                      {item.name}
-                  </button>
-                  </h2>
-                  <div
-                  id={`flush-collapse-${index}`}
-                  className="accordion-collapse collapse"
-                  aria-labelledby={`flush-heading-${index}`}
-                  data-bs-parent="#faq-accordion"
-                  >
-                  <div className="accordion-body text-start">{item.acceptedAnswer.text}</div>
-                  </div>
-              </div>
-              ))}
-          </div>
+          <Accordion defaultActiveKey="0" flush>
+            {faqData.mainEntity.map((item, index) => (
+              <Accordion.Item eventKey={index.toString()} key={index}>
+                <Accordion.Header>{item.name}</Accordion.Header>
+                <Accordion.Body>
+                  {item.acceptedAnswer.text}
+                </Accordion.Body>
+              </Accordion.Item>
+            ))}
+          </Accordion>
           <script
               type="application/ld+json"
               dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }}
           />
-        </div>
-      </div>
-    </div>
+        </Col>
+      </Row>
+    </Container>
   );
 };
 

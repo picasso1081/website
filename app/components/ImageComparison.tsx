@@ -27,20 +27,16 @@ const ImageComparison: React.FC<ImageComparisonProps> = ({ before, after, alt, i
   const handleMouseDown = useCallback((e: React.MouseEvent | React.TouchEvent) => {
     if (!containerRef.current || !isActive) return;
 
-    // Use requestAnimationFrame to ensure layout is calculated.
-    requestAnimationFrame(() => {
-      if (!containerRef.current) return;
+    setIsResizing(true);
+    document.body.classList.add('grabbing-cursor');
 
-      e.stopPropagation();
-      setIsResizing(true);
-      document.body.classList.add('grabbing-cursor');
+    const rect = containerRef.current.getBoundingClientRect();
+    const currentPositionPct = parseFloat(containerRef.current.style.getPropertyValue('--position'));
+    
+    const positionPct = isNaN(currentPositionPct) ? 50 : currentPositionPct;
 
-      const rect = containerRef.current.getBoundingClientRect();
-      const currentPositionPct = parseFloat(containerRef.current.style.getPropertyValue('--position'));
-
-      startX.current = 'touches' in e ? e.touches[0].clientX : e.clientX;
-      startPosPx.current = (currentPositionPct / 100) * rect.width;
-    });
+    startX.current = 'touches' in e ? e.touches[0].clientX : e.clientX;
+    startPosPx.current = (positionPct / 100) * rect.width;
   }, [isActive]);
 
   const handleResize = useCallback((e: MouseEvent | TouchEvent) => {
@@ -93,13 +89,9 @@ const ImageComparison: React.FC<ImageComparisonProps> = ({ before, after, alt, i
       <div className={styles.afterImage}>
         <Image src={after} alt={alt} fill sizes="(max-width: 960px) 100vw, 960px" />
       </div>
-      <Image 
-        src={before} 
-        alt={alt} 
-        fill 
-        sizes="(max-width: 960px) 100vw, 960px"
-        className={styles.beforeImage}
-      />
+      <div className={styles.beforeImageWrapper}>
+        <Image src={before} alt={alt} fill sizes="(max-width: 960px) 100vw, 960px" />
+      </div>
       <div 
         className={styles.slider}
         onMouseDown={handleMouseDown}

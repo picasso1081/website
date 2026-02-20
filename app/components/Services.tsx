@@ -1,6 +1,7 @@
-
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
+import { Container, Row, Col } from 'react-bootstrap';
 
 const Services = () => {
     const services = [
@@ -61,34 +62,31 @@ const Services = () => {
     ];
 
     return (
-        <div id="services" className="section">
-            <div className="container px-4 py-5">
-                <h2 className="pb-2 border-bottom text-center">A Few of Our Many Services</h2>
-                <div className="row row-cols-1 row-cols-md-3 g-4 py-5">
-                    {services.map((service, index) => (
-                        <div className="col" key={index}>
-                            <Link href={service.link} className="text-decoration-none">
-                                <div className="card h-100 text-center text-white" style={{ 
-                                    backgroundImage: `url(${service.image})`, 
-                                    backgroundSize: 'cover', 
-                                    backgroundPosition: 'center' 
-                                }}>
-                                    <div className="card-body" style={{
-                                        backgroundColor: 'rgba(0, 0, 0, 0.5)',
-                                        display: 'flex',
-                                        flexDirection: 'column',
-                                        justifyContent: 'center'
-                                    }}>
-                                        <h5 className="card-title">{service.title}</h5>
-                                        <p className="card-text">{service.description}</p>
-                                    </div>
+        <Container as="section" id="services" className="px-4 py-5">
+            <h2 className="pb-2 border-bottom text-center">A Few of Our Many Services</h2>
+            <Row xs={1} md={3} className="g-4 py-5">
+                {services.map((service, index) => (
+                    <Col key={index}>
+                        <Link href={service.link} className="text-decoration-none">
+                            <div className="card h-100 text-center text-white">
+                                <Image 
+                                    src={service.image} 
+                                    alt={service.title} 
+                                    width={500} 
+                                    height={500} 
+                                    className="card-img"
+                                    style={{ objectFit: 'cover', height: '100%' }} 
+                                />
+                                <div className="card-img-overlay" style={{ backgroundColor: 'rgba(0, 0, 0, 0.5)', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+                                    <h5 className="card-title">{service.title}</h5>
+                                    <p className="card-text">{service.description}</p>
                                 </div>
-                            </Link>
-                        </div>
-                    ))}
-                </div>
-            </div>
-        </div>
+                            </div>
+                        </Link>
+                    </Col>
+                ))}
+            </Row>
+        </Container>
     );
 };
 

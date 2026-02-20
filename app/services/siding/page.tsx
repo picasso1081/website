@@ -49,6 +49,7 @@ const SidingPage = () => {
             before="/house-wrap-siding-general-contractor-boston.jpeg"
             after="/vinyl-siding-before-general-contractor-boston.jpeg"
             alt="Working on a Vynll siding installation of a house in boston view of a siding replacement project"
+            isActive={true}
           />
         </section>
 

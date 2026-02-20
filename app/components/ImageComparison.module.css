@@ -1,12 +1,16 @@
-/* The main container establishes its own aspect ratio and positioning context */
+/* The main container should be flexible and fill its parent */
 .imageComparison {
-  position: relative;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   overflow: hidden;
   border-radius: 15px;
   cursor: col-resize;
   --position: 50%;
+  /* Make the container click-through by default */
+  pointer-events: none;
 }
 
 .afterImage, .beforeImageWrapper {
@@ -24,7 +28,6 @@
 .beforeImageWrapper :global(img) {
   /* Ensure the image covers the container without distortion */
   object-fit: cover;
-  pointer-events: none;
 }
 
 .afterImage { z-index: 1; }
@@ -43,6 +46,9 @@
   background-color: white;
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
   z-index: 3;
+  /* Re-enable pointer events only for the slider */
+  pointer-events: auto;
+  cursor: col-resize;
 }
 
 .sliderIcon {
@@ -59,6 +65,4 @@
   justify-content: center;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
   color: #333;
-  pointer-events: all;
-  cursor: col-resize;
 }

@@ -84,10 +84,18 @@ export default function HomePage() {
   return (
     <div>
       <Hero />
-      <About />
-      <Services />
-      <Faq />
-      <Carousel images={images} />
+      <div className="section">
+        <About />
+      </div>
+      <div className="section">
+        <Services />
+      </div>
+      <div className="section">
+        <Faq />
+      </div>
+      <div className="section">
+        <Carousel images={images} />
+      </div>
     </div>
   );
 }

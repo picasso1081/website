@@ -32,6 +32,7 @@ const StaircasesRailingsPage = () => {
             before="/top-stairs-before-general-contractor-boston.jpeg"
             after="/top-stairs-after-general-contractor-boston.jpeg"
             alt="Before and after of a staircase remodeling project in Boston."
+            isActive={true}
           />
         </section>
 
@@ -77,7 +78,7 @@ const StaircasesRailingsPage = () => {
                 style={{ width: '100%', height: 'auto' }}
               />
             </div>
-            <div className="col-md-6 order-md-1">
+            <div className="col-md-6 order-md-1 p-4">
               <h3>Railing Repair and Replacement</h3>
               <p>
                 Loose railings or damaged stairs can be a serious safety hazard. We provide expert repair and replacement services to restore the integrity and appearance of your existing staircase.

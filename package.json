@@ -3,27 +3,28 @@
         "version": "0.1.0",
         "private": true,
         "scripts": {
-          "dev": "next dev",
-          "build": "next build",
-          "start": "next start",
-          "lint": "eslint"
+                "dev": "next dev",
+                "build": "next build",
+                "start": "next start",
+                "lint": "eslint"
         },
         "dependencies": {
-          "@supabase/supabase-js": "latest",
-          "bootstrap": "latest",
-          "next": "latest",
-          "react": "latest",
-          "react-dom": "latest",
-          "react-icons": "latest"
+                "@supabase/supabase-js": "latest",
+                "bootstrap": "^5.3.8",
+                "next": "latest",
+                "react": "latest",
+                "react-bootstrap": "^2.10.10",
+                "react-bootstrap-icons": "^1.11.6",
+                "react-dom": "latest",
+                "react-icons": "latest"
         },
         "devDependencies": {
-          "@types/bootstrap": "latest",
-          "@types/estree": "latest",
-          "@types/node": "latest",
-          "@types/react": "latest",
-          "@types/react-dom": "latest",
-          "eslint": "latest",
-          "eslint-config-next": "latest",
-          "typescript": "latest"
+                "@types/estree": "latest",
+                "@types/node": "latest",
+                "@types/react": "latest",
+                "@types/react-dom": "latest",
+                "eslint": "^10.0.0",
+                "eslint-config-next": "^0.2.4",
+                "typescript": "latest"
         }
-      }
+}
